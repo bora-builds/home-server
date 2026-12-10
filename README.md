@@ -1,23 +1,31 @@
 # home-server
 
-My home server setup. Work in progress.
+**Turning an old PC into my own server.**
 
-## Hardware
-- Dell OptiPlex 7010, upgraded CPU, 16GB DDR3
-- NAS with two 8TB drives in RAID
+## The idea
 
-## Software
+I had an old Dell PC, so instead of leaving it to collect dust I'm turning it
+into a server for my files, photos, films and whatever else I think of. It's not
+finished yet.
+
+## What I'm using
+
+- Dell OptiPlex 7010 with a better CPU and 16GB of RAM
+- A NAS with two 8TB drives in RAID
 - Ubuntu Server
 
-## Progress
+## How far I've got
+
 - [x] Install Ubuntu Server
-- [ ] SSH with key login
-- [ ] Fixed IP (DHCP reservation)
-- [ ] Wired into its permanent spot
-- [ ] Tailscale for remote access
-- [ ] Docker
-- [ ] Pi-hole
+- [ ] Log into it from my laptop (SSH)
+- [ ] Give it an address that doesn't change
+- [ ] Plug it in where it's going to live
+- [ ] Reach it when I'm not at home (Tailscale)
+- [ ] Install Docker
+- [ ] Block ads on my network (Pi-hole)
 - [ ] File sharing
 - [ ] Photos
-- [ ] Media and music
-- [ ] Personal dashboard
+- [ ] Films and music
+- [ ] My own dashboard
+
+When something breaks, I write down how I fixed it in [notes.md](notes.md).
